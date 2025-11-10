@@ -1,0 +1,98 @@
+* {
+    margin: 60px;
+}
+body{
+    background-color: rgb(200, 248, 236);
+}
+
+/* Estilo del icono (☰) */
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: #333;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  padding: 5px 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.menu-vtn {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 200px;
+  height: 100%;
+  background-color: rgba(90, 141, 238, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;  /* 🔹 alinea todo a la izquierda */
+  padding-left: 25px;       /* 🔹 espacio interno desde el borde izquierdo */
+  transition: left 0.3s ease;
+  z-index: 999;
+}
+
+.menu-vtn a {
+  color: white;
+  text-decoration: none;
+  padding: 4px 0;           /* 🔹 un poquito de espacio entre links */
+  margin: 3px 0;            /* 🔹 espacio entre cada enlace */
+  text-align: left;         /* 🔹 texto alineado a la izquierda */
+  font-size: 18px;
+  display: flex;            /* 🔹 para alinear el puntico y el texto juntos */
+  align-items: center;
+  gap: 8px;                 /* 🔹 pequeño espacio entre el punto y el texto */
+  transition: 0.3s;
+}
+
+/* 🔹 Puntico antes de cada enlace */
+.menu-vtn a::before {
+  content: "•";             /* el puntico */
+  color: white;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.menu-vtn a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+/* Clase activa cuando el menú se abre */
+.menu-vtn.active {
+  left: 0; /* Se desliza hacia adentro */
+}
+
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: blueviolet;
+    font-size: 4em;
+}
+
+
+ h3{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2em;
+ }
+
+ .hero{
+    background-image: url(fondo.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(red, green, blue, alpha);
+    font-size: 3em;
+    font-family: Arial, Helvetica, sans-serif;
+
+ }
